@@ -28,7 +28,10 @@
 
     // Alles staat centraal in de repository 'assets'.
     const CENTRAL = "../assets/";
-    const IMAGE_FOLDERS = [`${CENTRAL}afbeeldingen/`, "assets/afbeeldingen/"];
+    // Afbeeldingen uit de methode staan in een privé repository en worden
+    // via Cloudflare online gezet; die komen als tweede plek aan bod.
+    const METHODE_IMAGES = "https://letterlab-beelden.alfacbelimino1.workers.dev/afbeeldingen/";
+    const IMAGE_FOLDERS = [`${CENTRAL}afbeeldingen/`, METHODE_IMAGES, "assets/afbeeldingen/"];
     const AUDIO = `${CENTRAL}audio/`;
     const INSTRUCTION_FOLDERS = [`${AUDIO}instructies/`, "assets/audio/instructies/"];
     const IMAGE_EXTENSIONS = [".webp", ".jpg", ".png", ".jpeg"];
